@@ -1,2 +1,1 @@
-# Hello, world!
-I study at MIREA
+Random text blablabla
